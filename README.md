@@ -149,13 +149,20 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 
 ---
 
+
+
+
+
 ## Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=faizanfatmi&bg_color=101010&color=d4d4d4&line=86efac&point=e7b86c&area=true&area_color=252525&hide_border=true" width="100%" alt="Contribution Graph"/>
+<img src="https://ghchart.rshah.org/39d353/faizanfatmi" width="100%" alt="GitHub Contribution Calendar"/>
 
 </div>
+
+
+
 
 ---
 
