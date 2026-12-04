@@ -1,16 +1,150 @@
 
-<div align="center">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="375" viewBox="0 0 800 300">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:101d35,100:291a45&height=200&section=header&text=Faizan%20Fatmi&fontSize=65&fontColor=f0f6fc&animation=fadeIn&fontAlignY=42&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Deep%20Learning&descSize=18&descAlignY=68&descColor=bc8cff" width="100%"/>
+  <title>Faizan Fatmi — Python IDE</title>
 
-<br/>
+  <defs>
+    <clipPath id="typing">
+      <rect x="200" y="65" width="600" height="200">
+        <animate attributeName="height"
+          values="0;200;200"
+          keyTimes="0;0.45;1"
+          dur="10s"
+          repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Machine+Learning+%26+Deep+Learning;Turning+Data+into+Meaningful+Insights;FastAPI+%7C+Django+%7C+Python;Learning.+Building.+Contributing." alt="Typing SVG"/>
+  <!-- Main Background -->
+  <rect width="800" height="300" rx="9" fill="#101010"/>
 
-<br/>
+  <!-- Title Bar -->
+  <rect width="800" height="32" rx="9" fill="#202020"/>
 
-<img src="https://img.shields.io/github/followers/faizanfatmi?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=58a6ff&labelColor=0d1117"/>
+  <circle cx="17" cy="16" r="5" fill="#ff605c"/>
+  <circle cx="33" cy="16" r="5" fill="#ffbd44"/>
+  <circle cx="49" cy="16" r="5" fill="#00ca4e"/>
 
-<img src="https://komarev.com/ghpvc/?username=faizanfatmi&style=for-the-badge&color=bc8cff&label=PROFILE+VIEWS"/>
+  <text x="400" y="20" fill="#aaaaaa"
+    font-family="monospace" font-size="12"
+    text-anchor="middle">
+    developer.py — Faizan's Workspace
+  </text>
 
-</div>
+  <!-- File Explorer -->
+  <rect y="32" width="155" height="245" fill="#171717"/>
+
+  <text x="14" y="53" fill="#999999"
+    font-family="monospace" font-size="11">
+    EXPLORER
+  </text>
+
+  <rect y="75" width="155" height="22" fill="#303030"/>
+
+  <g font-family="monospace" font-size="10" fill="#a3a3a3">
+    <text x="10" y="65">⌄ FAIZAN-FATMI</text>
+    <text x="20" y="88" fill="#86efac">developer.py</text>
+    <text x="20" y="111">machine_learning.py</text>
+    <text x="20" y="134">deep_learning.py</text>
+    <text x="20" y="157">computer_vision.py</text>
+    <text x="20" y="180">fastapi_app.py</text>
+    <text x="20" y="203">README.md</text>
+  </g>
+
+  <!-- Editor Tabs -->
+  <rect x="155" y="32" width="645" height="30" fill="#252525"/>
+  <rect x="155" y="32" width="150" height="30" fill="#101010"/>
+
+  <path d="M155 32H305" stroke="#4ade80" stroke-width="2"/>
+
+  <text x="170" y="51" fill="#d4d4d4"
+    font-family="monospace" font-size="12">
+    ◇ developer.py
+  </text>
+
+  <!-- Line Numbers -->
+  <g font-family="monospace" font-size="11" fill="#626262">
+    <text x="175" y="82">1</text>
+    <text x="175" y="101">2</text>
+    <text x="175" y="120">3</text>
+    <text x="175" y="139">4</text>
+    <text x="175" y="158">5</text>
+    <text x="175" y="177">6</text>
+    <text x="175" y="196">7</text>
+    <text x="175" y="215">8</text>
+    <text x="175" y="234">9</text>
+    <text x="175" y="253">10</text>
+  </g>
+
+  <!-- Animated Python Code -->
+  <g clip-path="url(#typing)"
+    font-family="monospace" font-size="14">
+
+    <text x="205" y="82" fill="#737373">
+      # Turning curiosity into intelligence
+    </text>
+
+    <text x="205" y="101">
+      <tspan fill="#e7b86c">class </tspan>
+      <tspan fill="#e5e5e5">Developer:</tspan>
+    </text>
+
+    <text x="238" y="120">
+      <tspan fill="#d4d4d4">name = </tspan>
+      <tspan fill="#86efac">"Faizan Fatmi"</tspan>
+    </text>
+
+    <text x="238" y="139">
+      <tspan fill="#d4d4d4">domain = </tspan>
+      <tspan fill="#86efac">"Data Science &amp; AI"</tspan>
+    </text>
+
+    <text x="238" y="158">
+      <tspan fill="#d4d4d4">skills = [</tspan>
+      <tspan fill="#86efac">"Python", "ML", "DL", "FastAPI"</tspan>
+      <tspan fill="#d4d4d4">]</tspan>
+    </text>
+
+    <text x="238" y="177">
+      <tspan fill="#d4d4d4">open_source = </tspan>
+      <tspan fill="#e7b86c">True</tspan>
+    </text>
+
+    <text x="205" y="215">
+      <tspan fill="#e7b86c">while True</tspan>
+      <tspan fill="#d4d4d4">:</tspan>
+    </text>
+
+    <text x="238" y="234" fill="#86efac">
+      learn()
+    </text>
+
+    <text x="238" y="253" fill="#86efac">
+      build()
+    </text>
+
+  </g>
+
+  <!-- Blinking Cursor -->
+  <rect x="300" y="240" width="8" height="16" fill="#86efac">
+    <animate attributeName="opacity"
+      values="1;0;1"
+      dur="1.1s"
+      repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Status Bar -->
+  <rect y="277" width="800" height="23" fill="#252525"/>
+
+  <text x="13" y="292" fill="#86efac"
+    font-family="monospace" font-size="11">
+    ⑂ main    ✓ Ready
+  </text>
+
+  <text x="785" y="292" fill="#b5b5b5"
+    font-family="monospace" font-size="11"
+    text-anchor="end">
+    UTF-8    Python    Ln 10, Col 12
+  </text>
+
+</svg>
