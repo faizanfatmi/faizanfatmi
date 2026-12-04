@@ -133,17 +133,14 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 
 ---
 
+
 ## GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=faizanfatmi&show_icons=true&hide_border=true&bg_color=101010&title_color=86efac&icon_color=e7b86c&text_color=d4d4d4" alt="GitHub Stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=faizanfatmi&theme=github_dark&bg_color=101010&title_color=86efac&text_color=d4d4d4&icon_color=e7b86c&border_color=101010" alt="GitHub Stats"/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizanfatmi&layout=compact&hide_border=true&bg_color=101010&title_color=86efac&text_color=d4d4d4" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com/?user=faizanfatmi&hide_border=true&background=101010&ring=86efac&fire=e7b86c&currStreakLabel=86efac&currStreakNum=d4d4d4&sideNums=d4d4d4&sideLabels=d4d4d4&dates=a3a3a3" alt="Contribution Streak"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=faizanfatmi&theme=github_dark&bg_color=101010&title_color=86efac&text_color=d4d4d4&border_color=101010" alt="Top Languages"/>
 
 </div>
 
@@ -153,14 +150,15 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 
 
 
+
+
 ## Contribution Activity
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/39d353/faizanfatmi" width="100%" alt="GitHub Contribution Calendar"/>
+<img src="https://contribkit.app/user/faizanfatmi.svg" width="100%" alt="Contribution Calendar"/>
 
 </div>
-
 
 
 
