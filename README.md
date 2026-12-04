@@ -146,24 +146,6 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 
 ---
 
-
-
-
-
-
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://contribkit.app/user/faizanfatmi.svg" width="100%" alt="Contribution Calendar"/>
-
-</div>
-
-
-
----
-
 ## Let's Connect
 
 <div align="center">
