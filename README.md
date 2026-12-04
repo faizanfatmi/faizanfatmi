@@ -1,15 +1,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:bc8cff&height=220&section=header&text=Faizan%20Fatmi&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20AI%20%26%20ML%20%7C%20Backend%20Development&descAlignY=60&descSize=17" width="100%"/>
-
-<a href="https://github.com/faizanfatmi">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Faizan+Fatmi;Data+Science+Enthusiast;Machine+Learning+%26+Deep+Learning;FastAPI+%26+Django+Developer;Open+Source+Contributor;Turning+Data+into+Intelligence" alt="Typing SVG"/>
-</a>
+<img src="./header.svg" width="100%" alt="Profile Header"/>
 
 <br/>
 
-<img src="https://img.shields.io/github/followers/faizanfatmi?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=58a6ff&labelColor=161b22"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Faizan+Fatmi;Data+Science+Enthusiast;Machine+Learning+%26+Deep+Learning;FastAPI+%26+Django+Developer;Open+Source+Enthusiast;Learning.+Building.+Contributing." alt="Typing SVG"/>
+
+<br/>
+
+<img src="https://img.shields.io/github/followers/faizanfatmi?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=58a6ff&labelColor=0d1117"/>
+
 <img src="https://komarev.com/ghpvc/?username=faizanfatmi&style=for-the-badge&color=bc8cff&label=PROFILE+VIEWS"/>
 
 </div>
@@ -21,24 +22,28 @@
 I'm a Computer Science and Engineering (Data Science) student passionate about Artificial Intelligence, Machine Learning, and Backend Development.
 
 - 🧠 Exploring Machine Learning, Deep Learning and Computer Vision.
-- 📊 Transforming raw data into meaningful insights.
-- ⚡ Building scalable APIs using FastAPI and Django.
-- 🌱 Constantly learning new technologies and improving my skills.
-- 🌍 Interested in open-source contributions and collaboration.
-- 🎯 Focused on solving real-world problems through technology.
+- 📊 Turning raw data into meaningful insights.
+- ⚡ Building APIs using FastAPI and Django.
+- 🌍 Passionate about open-source development.
+- 🌱 Always learning, experimenting and building.
+- 🎯 Interested in solving real-world problems through technology.
 
 ---
 
-## 🛠️ Technical Arsenal
-
-<div align="center">
+## 🚀 Tech Stack
 
 ### 💻 Programming Languages
+
+<div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+</div>
+
 ### 📊 Data Science & Visualization
+
+<div align="center">
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -47,32 +52,59 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
+</div>
+
 ### 🤖 Machine Learning & Deep Learning
 
-![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+<div align="center">
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+
+</div>
+
+### 👁️ Computer Vision
+
+<div align="center">
+
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
+</div>
+
 ### ⚙️ Backend & API Development
+
+<div align="center">
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
+</div>
+
 ### 🎨 Frontend Development
+
+<div align="center">
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+</div>
+
 ### ☁️ DevOps & Cloud
+
+<div align="center">
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-### 🧰 Tools & Development Environment
+</div>
+
+### 🛠️ Tools & Platforms
+
+<div align="center">
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -89,13 +121,13 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 
 <div align="center">
 
-| Domain | Focus |
-| :--- | :--- |
+| Domain | Areas of Focus |
+|:---|:---|
 | 📊 Data Science | Data Analysis & Visualization |
 | 🤖 Machine Learning | Predictive Modeling & Classification |
 | 🧠 Deep Learning | Neural Networks & CNNs |
 | 👁️ Computer Vision | Image Processing & Object Detection |
-| ⚡ Backend Engineering | REST APIs & Scalable Applications |
+| ⚡ Backend Development | REST APIs & Scalable Applications |
 | 🌍 Open Source | Collaboration & Contributions |
 
 </div>
@@ -112,7 +144,7 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=faizanfatmi&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=faizanfatmi&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF"/>
 
 </div>
 
@@ -138,7 +170,7 @@ I'm a Computer Science and Engineering (Data Science) student passionate about A
 
 <br/><br/>
 
-**Always open to learning, collaboration, and exciting opportunities.**
+**Open to collaboration, learning and exciting opportunities.**
 
 </div>
 
